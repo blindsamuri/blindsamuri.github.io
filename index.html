@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- EDIT 1 of 3: your company name in the title -->
+<title>Your Company — Certified Drivers for Crestron Home</title>
+<meta name="description" content="Certified IP device drivers for Crestron Home, built for professional AV integrators. Licensed per processor, delivered as a download. Online store launching soon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FAFBFC;
+    --ink:#14181D;
+    --steel:#5A6572;
+    --line:#D8DEE4;
+    --led-amber:#E8930C;
+    --led-green:#2F9E5B;
+    --console:#10161C;
+    --console-text:#C6D2DC;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'IBM Plex Sans',sans-serif;
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{max-width:880px;margin:0 auto;padding:0 24px}
+  a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:3px}
+  a:hover{color:var(--led-amber)}
+  :focus-visible{outline:2px solid var(--led-amber);outline-offset:3px;border-radius:2px}
+
+  /* ---------- title block (engineering-drawing stamp) ---------- */
+  .titleblock{
+    display:grid;
+    grid-template-columns:1fr auto auto;
+    border-bottom:1px solid var(--ink);
+    padding:20px 0 14px;
+    gap:32px;
+    align-items:end;
+  }
+  .tb-field{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--steel)}
+  .tb-field strong{display:block;color:var(--ink);font-weight:500;letter-spacing:.06em;margin-top:2px}
+  .led{
+    display:inline-block;width:8px;height:8px;border-radius:50%;
+    background:var(--led-amber);margin-right:7px;vertical-align:1px;
+    animation:pulse 2.4s ease-in-out infinite;
+  }
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  @media (prefers-reduced-motion: reduce){
+    .led{animation:none}
+    html{scroll-behavior:auto}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{padding:88px 0 64px;border-bottom:1px solid var(--line)}
+  .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--led-amber);font-weight:500;margin-bottom:22px}
+  h1{
+    font-family:'Archivo',sans-serif;
+    font-variation-settings:'wdth' 118;
+    font-weight:800;
+    font-size:clamp(38px,6.4vw,62px);
+    line-height:1.02;
+    letter-spacing:-.015em;
+    max-width:14ch;
+  }
+  .hero p.lede{margin-top:26px;font-size:19px;color:var(--steel);max-width:56ch}
+  .hero p.lede b{color:var(--ink);font-weight:600}
+
+  /* ---------- console (signature) ---------- */
+  .console{
+    margin-top:48px;
+    background:var(--console);
+    border-radius:4px;
+    padding:22px 24px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13.5px;
+    line-height:1.75;
+    color:var(--console-text);
+    overflow-x:auto;
+  }
+  .console .dim{color:#5F7080}
+  .console .ok{color:#63C888}
+  .console .amber{color:#F0AC3F}
+  .console-caption{
+    font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--steel);margin-top:10px;
+  }
+
+  /* ---------- spec sections ---------- */
+  section{padding:56px 0;border-bottom:1px solid var(--line)}
+  .sec-label{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--steel);margin-bottom:28px}
+  .specrow{
+    display:grid;grid-template-columns:220px 1fr;gap:24px;
+    padding:18px 0;border-top:1px solid var(--line);
+  }
+  .specrow:first-of-type{border-top:none;padding-top:0}
+  .specrow h3{font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 108;font-weight:700;font-size:17px;letter-spacing:-.005em}
+  .specrow p{color:var(--steel);font-size:16px}
+  .specrow p b{color:var(--ink);font-weight:600}
+
+  /* ---------- line-up list ---------- */
+  .lineup{list-style:none}
+  .lineup li{
+    display:flex;align-items:baseline;gap:14px;
+    padding:13px 0;border-top:1px solid var(--line);
+    font-size:16.5px;
+  }
+  .lineup li:first-child{border-top:none}
+  .lineup .dot{width:7px;height:7px;border-radius:50%;background:var(--led-green);flex:none;align-self:center}
+  .lineup .note{margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--steel)}
+
+  /* ---------- contact ---------- */
+  .contact p{max-width:58ch;color:var(--steel)}
+  .contact .mail{
+    display:inline-block;margin-top:22px;
+    font-family:'IBM Plex Mono',monospace;font-size:16px;
+    border:1px solid var(--ink);border-radius:3px;
+    padding:13px 20px;text-decoration:none;
+  }
+  .contact .mail:hover{background:var(--ink);color:var(--paper)}
+  .trade{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--steel);margin-top:16px}
+
+  /* ---------- footer ---------- */
+  footer{padding:34px 0 56px;font-size:13px;color:var(--steel)}
+  footer p+p{margin-top:8px}
+
+  @media (max-width:640px){
+    .titleblock{grid-template-columns:1fr;gap:10px;align-items:start}
+    .specrow{grid-template-columns:1fr;gap:6px}
+    .lineup .note{display:none}
+    .hero{padding:64px 0 48px}
+  }
+</style>
+</head>
+<body>
+
+<div class="sheet">
+
+  <header class="titleblock">
+    <div class="tb-field">Document
+      <strong>Product Bulletin — 001</strong>
+    </div>
+    <div class="tb-field">Platform
+      <strong>Crestron Home&reg; OS</strong>
+    </div>
+    <div class="tb-field">Status
+      <strong><span class="led" aria-hidden="true"></span>Store launching</strong>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <p class="eyebrow">Drivers for the trade, by the trade</p>
+      <h1>Certified drivers for Crestron&nbsp;Home.</h1>
+      <p class="lede">IP device drivers engineered for professional integrators — <b>built, tested and supported by a working integrator</b>, not a badge-engineering shop. Licensed per processor and delivered as a download, so your project isn't waiting on a courier or a callback.</p>
+
+      <div class="console" role="img" aria-label="Illustrative Crestron console output showing a driver loading and its licence validating">
+<span class="dim">CP4-R&gt;</span> progload -p:05
+Loading driver <span class="amber">MediaSTB_IP_v1.0.pkg</span> ................ <span class="ok">OK</span>
+<span class="dim">[License]</span> Key accepted — locked to this processor
+<span class="dim">[License]</span> Initializing → <span class="ok">Licensed</span>
+Driver online. Transport ready in <span class="ok">2.4s</span>.
+      </div>
+      <p class="console-caption">Illustrative output — commissioning, not configuring</p>
+    </div>
+
+    <section aria-labelledby="how">
+      <p class="sec-label" id="how">01 / How our drivers work</p>
+
+      <div class="specrow">
+        <h3>Certified &amp; tested</h3>
+        <p>Written against the Crestron Certified Drivers SDK and proven on real hardware in real installs — <b>4-Series ready</b>, with the edge cases already found so you don't find them on site.</p>
+      </div>
+
+      <div class="specrow">
+        <h3>Licensed per processor</h3>
+        <p>Buy online, get your key and .pkg by email in minutes. The licence locks to your controller, <b>keeps working if the site loses internet</b>, and moves with you when hardware is swapped.</p>
+      </div>
+
+      <div class="specrow">
+        <h3>Dealer-direct support</h3>
+        <p>Questions answered by the person who wrote the code and commissions these systems for a living. <b>No ticket queue theatre.</b></p>
+      </div>
+    </section>
+
+    <section aria-labelledby="lineup">
+      <p class="sec-label" id="lineup">02 / Launch line-up</p>
+      <ul class="lineup">
+        <li><span class="dot" aria-hidden="true"></span>Streaming set-top boxes (IP control)<span class="note">In certification</span></li>
+        <li><span class="dot" aria-hidden="true"></span>Motorised blinds &amp; shading<span class="note">Shipping</span></li>
+        <li><span class="dot" aria-hidden="true"></span>Door entry &amp; intercom<span class="note">Shipping</span></li>
+        <li><span class="dot" aria-hidden="true"></span>AV switching &amp; matrix control<span class="note">Shipping</span></li>
+        <li><span class="dot" aria-hidden="true"></span>Environmental &amp; weather data<span class="note">Shipping</span></li>
+      </ul>
+    </section>
+
+    <section class="contact" aria-labelledby="contact">
+      <p class="sec-label" id="contact">03 / Early access &amp; enquiries</p>
+      <p>The online store — with instant licence delivery and trial keys — is launching shortly. For early access, project enquiries, or a driver you wish existed, get in touch.</p>
+      <!-- EDIT 2 of 3: your contact email (both the href and the visible text) -->
+      <a class="mail" href="mailto:hello@yourdomain.co.uk">hello@yourdomain.co.uk</a>
+      <p class="trade">Trade sales — for AV professionals</p>
+    </section>
+  </main>
+
+  <footer>
+    <!-- EDIT 3 of 3: your company name -->
+    <p>&copy; 2026 Your Company. All rights reserved.</p>
+    <p>Crestron&reg; and Crestron Home&reg; are trademarks of Crestron Electronics, Inc. This is an independent business, not affiliated with or endorsed by Crestron Electronics, Inc.</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
